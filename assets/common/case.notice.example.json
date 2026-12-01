@@ -1,0 +1,26 @@
+{
+ "output": "notice",
+ "form": "guangdong-safety-notice",
+ "category": "safety",
+ "project": "示例工程名称（用户提供，逐字一致）",
+ "out_name": "安全隐患整改通知（GDAQ30308 2026 007）",
+ "notice": {
+  "no": "GDAQ30308 2026 007",
+  "date": "2026年11月28日",
+  "deadline_days": 3,
+  "to": "××建筑工程有限公司××项目部",
+  "reason": "检查事由（GD-B-215/监理2015-3 用，安全类可省略）",
+  "items": [
+   {
+    "no": "1",
+    "text": "第1条问题描述（部位＋现象＋性质，以用户给的为准）",
+    "photos": {"before": ["photos/01-问题.jpg"]}
+   },
+   {
+    "no": "2",
+    "text": "第2条问题描述",
+    "photos": {"before": ["photos/02-问题.jpg"]}
+   }
+  ]
+ }
+}
